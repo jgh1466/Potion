@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Drink photos
+- Bottle photos are CDN asset pointers in `src/assets/drinks/<drink id>.png.asset.json`, mapped by drink id in `src/lib/drink-images.ts`; ids without an entry show the "POTION" placeholder. Why: uploads have Korean filenames, ids are stable ASCII keys.

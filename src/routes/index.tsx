@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
 import { drinksData, foodsData, type Drink, type DrinkCategory } from "@/lib/menu-data";
+import { drinkImages } from "@/lib/drink-images";
 import { cn } from "@/lib/utils";
 
 const TITLE = "POTION | 경주 전통주 바 & 양조장";
@@ -139,7 +140,18 @@ function DrinkCard({
     <div className={cardClass}>
       <div className="flex items-start gap-3.5">
         <div className="flex h-[92px] w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border bg-muted text-center text-[0.7rem] text-muted-foreground">
-          POTION
+          {drinkImages[drink.id] ? (
+            <img
+              src={drinkImages[drink.id]}
+              alt={ko ? drink.ko : drink.en}
+              width={64}
+              height={92}
+              loading="lazy"
+              className="h-full w-full object-contain p-1"
+            />
+          ) : (
+            "POTION"
+          )}
         </div>
         <div className="min-w-0 flex-1">
           <div className="flex items-start justify-between gap-2">
