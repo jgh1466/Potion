@@ -97,10 +97,11 @@ const SPECIALS = [
 const cardClass = "mb-3 rounded-xl border border-border bg-card p-4";
 const priceClass = "whitespace-nowrap text-right text-[0.96rem] font-bold text-brand";
 
-function SectionHeader({ children }: { children: string }) {
+function SectionHeader({ children, note }: { children: string; note?: string }) {
   return (
-    <div className="mb-3.5 flex items-baseline justify-between border-b-2 border-foreground pb-1.5">
+    <div className="mb-3.5 flex flex-wrap items-baseline gap-x-2 border-b-2 border-foreground pb-1.5">
       <h2 className="font-serif text-[1.18rem] font-bold">{children}</h2>
+      {note ? <span className="text-[0.76rem] text-muted-foreground">{note}</span> : null}
     </div>
   );
 }
@@ -387,7 +388,9 @@ function Index() {
             ))}
 
             <section id="sec-special" className="mt-7 scroll-mt-[145px]">
-              <SectionHeader>{ko ? "칵테일 & 음료" : "Cocktails & Beverages"}</SectionHeader>
+              <SectionHeader note={ko ? "1인당 1잔 한정 판매" : "Limited to 1 Glass per Person"}>
+                {ko ? "칵테일 & 음료" : "Cocktails & Beverages"}
+              </SectionHeader>
               {SPECIALS.map((s) => (
                 <div key={s.ko} className={cardClass}>
                   <div className="flex items-start justify-between gap-2">
