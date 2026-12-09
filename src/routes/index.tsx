@@ -281,7 +281,7 @@ function Index() {
   }
 
   return (
-    <div className="pb-20">
+    <div className="bg-intro min-h-screen pb-20">
       <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
         <div className="mx-auto flex max-w-[720px] items-center justify-between px-4 pt-3 pb-2">
           <button
