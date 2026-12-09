@@ -51,13 +51,6 @@ const DRINK_SECTIONS: {
     titleKo: "청·약주",
     titleEn: "Cheongju & Yakju",
   },
-  {
-    key: "fruit",
-    navKo: "과실주",
-    navEn: "Fruit Wine",
-    titleKo: "과실주",
-    titleEn: "Fruit Wine & Cider",
-  },
   { key: "soju", navKo: "소주", navEn: "Soju", titleKo: "소주", titleEn: "Soju" },
   {
     key: "spirits",
@@ -441,9 +434,7 @@ function Index() {
               {ko ? "포션(POTION)이 전하고 싶은 이야기" : "The Story of POTION"}
             </h2>
             <p className="text-[0.9rem] text-body-text">
-              {ko
-                ? "경주에서 빚는 발효주와 전통주의 매력을 전하는 포션(POTION)의 공간입니다."
-                : "A space by POTION in Gyeongju sharing the craft and character of Korean fermented and traditional liquors."}
+              {ko ? "준비중입니다." : "Coming soon."}
             </p>
           </div>
         ) : null}
@@ -454,9 +445,7 @@ function Index() {
               {ko ? "공지사항 & 인스타그램 (@POTION_HAVEN)" : "Notices & Instagram (@POTION_HAVEN)"}
             </h2>
             <p className="text-[0.9rem] text-body-text">
-              {ko
-                ? "매장 소식과 프로모션은 @POTION_HAVEN 및 매장 내 안내를 통해 확인하실 수 있습니다."
-                : "Check @POTION_HAVEN and in-store notices for current events and updates."}
+              {ko ? "준비중입니다." : "Coming soon."}
             </p>
           </div>
         ) : null}
@@ -467,19 +456,7 @@ function Index() {
               {ko ? "🔒 비밀의 방" : "🔒 The Secret Room"}
             </h3>
             <p className="mx-auto max-w-[380px] text-[0.88rem] text-ink-muted">
-              {ko ? (
-                <>
-                  포션의 단골과 주류 매니아를 위한 비공개 공간입니다.
-                  <br />
-                  추후 시크릿 노트와 커뮤니티 기능이 이곳에서 열립니다.
-                </>
-              ) : (
-                <>
-                  A private space reserved for POTION regulars and liquor enthusiasts.
-                  <br />
-                  Secret notes and community features coming soon.
-                </>
-              )}
+              {ko ? "준비중입니다." : "Coming soon."}
             </p>
           </div>
         ) : null}
