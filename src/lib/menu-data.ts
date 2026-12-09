@@ -1,0 +1,375 @@
+export type Drink = {
+  id: string;
+  img: string;
+  ko: string;
+  en: string;
+  typeKo: string;
+  typeEn: string;
+  abv: string;
+  makerKo: string;
+  makerEn: string;
+  bottle: string;
+  glass?: string;
+  likes: number;
+  tagsKo: string[];
+  tagsEn: string[];
+  detailKo: string;
+  detailEn: string;
+};
+
+export type Food = {
+  ko: string;
+  en: string;
+  price: string;
+  comboKo: string;
+  comboEn: string;
+  comboPrice: string;
+  descKo: string;
+  descEn: string;
+};
+
+export type DrinkCategory = "takju" | "yakju" | "fruit" | "soju" | "spirits";
+
+export const drinksData: Record<DrinkCategory, Drink[]> = {
+  takju: [
+    {
+      id: "baekryeon",
+      img: "백력미스티.PNG",
+      ko: "백련미스티",
+      en: "Baekryeon Misty",
+      typeKo: "탁주",
+      typeEn: "Takju",
+      abv: "7%",
+      makerKo: "신평양조장",
+      makerEn: "Sinpyeong Brewery",
+      bottle: "10,000원",
+      likes: 12,
+      tagsKo: ["#연잎", "#부드러움", "#살균"],
+      tagsEn: ["#LotusLeaf", "#Smooth", "#Pasteurized"],
+      detailKo: "하얀 연잎을 함께 넣어 빚은 살균 탁주로, 은은한 향과 깔끔한 목넘김이 특징입니다.",
+      detailEn:
+        "Pasteurized takju brewed with white lotus leaves, featuring subtle floral aroma and a clean finish.",
+    },
+    {
+      id: "boritak",
+      img: "boritak.png",
+      ko: "보리탁 막걸리",
+      en: "Boritak Makgeolli",
+      typeKo: "탁주",
+      typeEn: "Takju",
+      abv: "5.5%",
+      makerKo: "경주전통술도가",
+      makerEn: "Gyeongju Traditional Brewery",
+      bottle: "6,000원",
+      likes: 14,
+      tagsKo: ["#보리", "#조리퐁", "#달달"],
+      tagsEn: ["#Barley", "#ToastedCereal", "#Sweet"],
+      detailKo: "보리의 고소한 곡물 풍미와 부드러운 단맛이 어우러지는 탁주입니다.",
+      detailEn: "Pairs roasted barley character with approachable sweetness.",
+    },
+  ],
+  yakju: [
+    {
+      id: "bokdanji",
+      img: "bokdanji.png",
+      ko: "복단지 약주",
+      en: "Bokdanji Yakju",
+      typeKo: "약주",
+      typeEn: "Yakju",
+      abv: "14%",
+      makerKo: "술아원",
+      makerEn: "Soolawon",
+      bottle: "42,000원",
+      likes: 18,
+      tagsKo: ["#복분자", "#드라이", "#쌉쌀"],
+      tagsEn: ["#Raspberry", "#Dry", "#Bitter"],
+      detailKo: "복분자의 풍미와 단맛을 절제한 드라이한 스타일이 돋보이는 약주입니다.",
+      detailEn: "Highlights black raspberry character with a dry, structured profile.",
+    },
+    {
+      id: "gyeongseong",
+      img: "gyeongseong.png",
+      ko: "경성과하주",
+      en: "Gyeongseong Gwahaju",
+      typeKo: "약주",
+      typeEn: "Yakju",
+      abv: "20%",
+      makerKo: "술아원",
+      makerEn: "Soolawon",
+      bottle: "55,000원",
+      glass: "18,000원",
+      likes: 21,
+      tagsKo: ["#포도", "#배", "#꿀"],
+      tagsEn: ["#Grape", "#Pear", "#Honey"],
+      detailKo: "과실의 농축된 향과 꿀 같은 여운을 지닌 과하주 스타일의 약주입니다.",
+      detailEn: "Fortified Gwahaju-style yakju with concentrated notes of grape, pear, and honey.",
+    },
+    {
+      id: "geumsan",
+      img: "geumsan.png",
+      ko: "금산인삼주",
+      en: "Geumsan Insamju",
+      typeKo: "약주",
+      typeEn: "Yakju",
+      abv: "12.5%",
+      makerKo: "금산인삼주",
+      makerEn: "Geumsan Insamju",
+      bottle: "11,000원",
+      likes: 8,
+      tagsKo: ["#달달", "#은은", "#부드러움"],
+      tagsEn: ["#Sweet", "#Subtle", "#Smooth"],
+      detailKo: "은은한 단맛과 부드러운 질감으로 편하게 즐기기 좋은 인삼 약주입니다.",
+      detailEn: "Smooth and gently sweet ginseng yakju with a subtle herbal finish.",
+    },
+    {
+      id: "hansan",
+      img: "hansan.png",
+      ko: "한산소곡주",
+      en: "Hansan Sogokju",
+      typeKo: "약주",
+      typeEn: "Yakju",
+      abv: "18%",
+      makerKo: "한산소곡주",
+      makerEn: "Hansan Sogokju",
+      bottle: "20,000원",
+      likes: 16,
+      tagsKo: ["#발효향", "#짭짤", "#스파이시"],
+      tagsEn: ["#RichFermented", "#SavoryUmami", "#Spicy"],
+      detailKo: "깊은 발효 감칠맛과 은은한 매콤함(스파이시)이 이어지는 전통 약주입니다.",
+      detailEn: "Known for rich fermented umami, savory depth, and a warm spicy finish.",
+    },
+    {
+      id: "gyeongju_beopju",
+      img: "gyeongju_beopju.png",
+      ko: "경주법주",
+      en: "Gyeongju Beopju",
+      typeKo: "청주",
+      typeEn: "Cheongju",
+      abv: "13%",
+      makerKo: "경주법주",
+      makerEn: "Gyeongju Beopju",
+      bottle: "6,000원",
+      likes: 11,
+      tagsKo: ["#바나나", "#쌀", "#아카시아"],
+      tagsEn: ["#Banana", "#Rice", "#Acacia"],
+      detailKo: "쌀과 아카시아, 바나나를 연상시키는 은은한 향이 조화로운 청주입니다.",
+      detailEn: "Clear rice wine with subtle notes of rice, acacia, and banana.",
+    },
+  ],
+  fruit: [
+    {
+      id: "berry",
+      img: "berry.png",
+      ko: "베리 딜리셔스",
+      en: "Berry Delicious",
+      typeKo: "사이더",
+      typeEn: "Cider",
+      abv: "4.6%",
+      makerKo: "댄싱사이더",
+      makerEn: "Dancing Cider",
+      bottle: "9,000원",
+      likes: 19,
+      tagsKo: ["#석류", "#체리", "#탄산"],
+      tagsEn: ["#Pomegranate", "#Cherry", "#CarbonicAcid"],
+      detailKo: "석류와 체리의 과즙감과 산뜻한 탄산이 어우러지는 과실주(사이더)입니다.",
+      detailEn: "Refreshing fruit cider with pomegranate, cherry, and lively effervescence.",
+    },
+  ],
+  soju: [
+    {
+      id: "donghae",
+      img: "donghae.png",
+      ko: "동해소주",
+      en: "Donghae Soju",
+      typeKo: "소주",
+      typeEn: "Soju",
+      abv: "17.5%",
+      makerKo: "설악프로방스 배꽃마을",
+      makerEn: "Seorak Provence Baekkkeot Village",
+      bottle: "7,000원",
+      likes: 17,
+      tagsKo: ["#전통", "#누룽지", "#부드러움"],
+      tagsEn: ["#Traditional", "#ScorchedRice", "#Smooth"],
+      detailKo: "구수한 누룽지 뉘앙스와 부드러운 목넘김이 특징인 증류식 소주입니다.",
+      detailEn: "Distilled soju offering toasted scorched-rice notes and a smooth finish.",
+    },
+    {
+      id: "andong",
+      img: "andong.png",
+      ko: "안동소주",
+      en: "Andong Soju",
+      typeKo: "소주",
+      typeEn: "Soju",
+      abv: "22%",
+      makerKo: "명인안동소주",
+      makerEn: "Myeongin Andong Soju",
+      bottle: "12,000원",
+      likes: 14,
+      tagsKo: ["#쌀", "#드라이", "#꽃향"],
+      tagsEn: ["#Rice", "#Dry", "#Floral"],
+      detailKo: "깔끔한 쌀 향과 드라이한 마무리, 은은한 꽃향이 돋보이는 소주입니다.",
+      detailEn: "Dry rice-distilled soju with clean grain aroma and subtle floral notes.",
+    },
+    {
+      id: "samhae",
+      img: "samhae.png",
+      ko: "삼해소주",
+      en: "Samhae Soju",
+      typeKo: "소주",
+      typeEn: "Soju",
+      abv: "45%",
+      makerKo: "삼해소주",
+      makerEn: "Samhae Soju",
+      bottle: "60,500원",
+      glass: "12,000원",
+      likes: 22,
+      tagsKo: ["#소나무", "#박하", "#로즈마리"],
+      tagsEn: ["#Pine", "#Mint", "#Rosemary"],
+      detailKo: "소나무·박하·로즈마리 계열의 허브·솔 향이 살아있는 고도수 전통 소주입니다.",
+      detailEn: "High-proof traditional soju featuring aromatic notes of pine, mint, and rosemary.",
+    },
+  ],
+  spirits: [
+    {
+      id: "apple_spirit",
+      img: "apple_spirit.png",
+      ko: "애플 스피릿",
+      en: "Apple Spirit",
+      typeKo: "브랜디",
+      typeEn: "Brandy",
+      abv: "20%",
+      makerKo: "댄싱사이더",
+      makerEn: "Dancing Cider",
+      bottle: "16,500원",
+      likes: 10,
+      tagsKo: ["#사과", "#부드러움", "#드라이"],
+      tagsEn: ["#Apple", "#Smooth", "#Dry"],
+      detailKo: "사과의 향을 살리고 드라이하게 풀어낸 20도 증류주입니다.",
+      detailEn: "20% apple spirit with crisp orchard aroma and a dry finish.",
+    },
+    {
+      id: "goryangju_red",
+      img: "goryangju_red.png",
+      ko: "서울고량주 레드",
+      en: "Seoul Goryangju Red",
+      typeKo: "고량주",
+      typeEn: "Goryangju",
+      abv: "35%",
+      makerKo: "한국고량주",
+      makerEn: "Hankook Goryangju",
+      bottle: "28,000원",
+      likes: 15,
+      tagsKo: ["#고도수", "#파인애플", "#꽃향"],
+      tagsEn: ["#HighABV", "#Pineapple", "#Floral"],
+      detailKo: "파인애플과 꽃향 계열의 화사한 향조가 인상적인 35도 고량주입니다.",
+      detailEn: "35% goryangju expressive with tropical pineapple and floral aromatics.",
+    },
+    {
+      id: "goryangju_oak",
+      img: "goryangju_oak.png",
+      ko: "서울고량주 오크",
+      en: "Seoul Goryangju Oak",
+      typeKo: "고량주",
+      typeEn: "Goryangju",
+      abv: "40%",
+      makerKo: "한국고량주",
+      makerEn: "Hankook Goryangju",
+      bottle: "35,000원",
+      likes: 20,
+      tagsKo: ["#위스키", "#파인애플", "#초코릿"],
+      tagsEn: ["#Whiskey", "#Pineapple", "#Chocolate"],
+      detailKo: "파인애플 향에 초콜릿과 오크·위스키 뉘앙스가 더해진 40도 고량주입니다.",
+      detailEn: "40% spirit blending pineapple notes with chocolate and oak character.",
+    },
+    {
+      id: "susam43",
+      img: "susam43.png",
+      ko: "수삼43",
+      en: "Susam 43",
+      typeKo: "증류주",
+      typeEn: "Distilled Spirits",
+      abv: "43%",
+      makerKo: "금산인삼주",
+      makerEn: "Geumsan Insamju",
+      bottle: "36,000원",
+      likes: 12,
+      tagsKo: ["#통인삼", "#고도수", "#스파이시"],
+      tagsEn: ["#WholeGinseng", "#HighProof", "#Spicy"],
+      detailKo: "통인삼의 존재감과 43도의 묵직한 타격감, 스파이시한 여운이 특징입니다.",
+      detailEn: "43% distilled spirit with whole ginseng character and a warming spicy finish.",
+    },
+  ],
+};
+
+export const foodsData: Food[] = [
+  {
+    ko: "닭도리탕",
+    en: "Spicy Chicken Stew",
+    price: "13,000원",
+    comboKo: "한병 세트: 백련 미스티",
+    comboEn: "Bottle Combo: Baekryeon Misty",
+    comboPrice: "21,000원",
+    descKo:
+      "매운맛의 자극을 백련미스티의 은은한 단맛과 바나나 향이 완화해 부드럽고 균형잡힌 맛으로 이어집니다.",
+    descEn:
+      "The fiery kick of the spice is softened by Baekryeon Misty's subtle sweetness and banana aroma, leading to a smooth, balanced finish.",
+  },
+  {
+    ko: "버섯파스타",
+    en: "Mushroom Pasta",
+    price: "12,000원",
+    comboKo: "한병 세트: 한산소곡주",
+    comboEn: "Bottle Combo: Hansan Sogokju",
+    comboPrice: "27,000원",
+    descKo:
+      "파스타의 묵직한 풍미와 한산소곡주의 진한 발효향이 어울리며 마지막에 은은한 매콤함이 깔끔하게 마무리 됩니다.",
+    descEn:
+      "The rich flavor of the pasta pairs beautifully with the deep, fermented aroma of Hansan Sogokju, while a subtle hint of spiciness provides a clean and crisp finish.",
+  },
+  {
+    ko: "파전",
+    en: "Green Onion Pancake",
+    price: "7,000원",
+    comboKo: "한병 세트: 보리탁 막걸리",
+    comboEn: "Bottle Combo: Boritak Makgeolli",
+    comboPrice: "12,000원",
+    descKo:
+      "파전의 바삭하고 기름진 풍미를 막걸리의 산뜻한 탄산과 산미가 깔끔하게 잡아주는 조합입니다.",
+    descEn:
+      "The crispy, savory flavors of green onion pancake pair refreshingly with the crisp carbonation and acidity of makgeolli.",
+  },
+  {
+    ko: "오뎅탕",
+    en: "Fish Cake Soup",
+    price: "10,000원",
+    comboKo: "한 병 세트: 경주법주",
+    comboEn: "Bottle Combo: Gyeongju Beopju",
+    comboPrice: "15,000원",
+    descKo:
+      "오뎅탕의 깊은 감칠맛을 따뜻한 청주의 온화한 쌀 향이 텁텁함 없이 깔끔하게 마무리합니다.",
+    descEn: "Warm rice notes of cheongju cleanly round off the savory broth of fish cake soup.",
+  },
+  {
+    ko: "새우완탕면",
+    en: "Shrimp Wonton Noodle Soup",
+    price: "가격 확인 필요",
+    comboKo: "한병 세트: 서울고량주 레드",
+    comboEn: "Bottle Combo: Seoul Goryangju Red",
+    comboPrice: "가격 확인 필요",
+    descKo: "완탕면의 담백한 감칠맛을 고량주의 화려한 향과 깔끔한 도수가 산뜻하게 정돈해 줍니다.",
+    descEn:
+      "The vibrant fruity aroma and crisp finish of Goryangju neatly round off the delicate umami of wonton soup.",
+  },
+  {
+    ko: "치즈 플레이트",
+    en: "Cheese Plate",
+    price: "10,000원",
+    comboKo: "한병 세트: 사이더",
+    comboEn: "Bottle Combo: Cider",
+    comboPrice: "17,500원",
+    descKo:
+      "치즈의 감칠맛, 꿀의 달콤, 견과류의 고소함의 다양한 풍미가 사이더의 시원한 청량감이 입안을 정돈해 줍니다.",
+    descEn:
+      "A rich variety of flavors—savory cheese, sweet honey, and nutty nuts—is neatly refreshed by the cool, crisp effervescence of the cider.",
+  },
+];
