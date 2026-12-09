@@ -352,10 +352,10 @@ export const foodsData: Food[] = [
   {
     ko: "새우완탕면",
     en: "Shrimp Wonton Noodle Soup",
-    price: "가격 확인 필요",
+    price: "9,000원",
     comboKo: "한병 세트: 서울고량주 레드",
     comboEn: "Bottle Combo: Seoul Goryangju Red",
-    comboPrice: "가격 확인 필요",
+    comboPrice: "28,000원",
     descKo: "완탕면의 담백한 감칠맛을 고량주의 화려한 향과 깔끔한 도수가 산뜻하게 정돈해 줍니다.",
     descEn:
       "The vibrant fruity aroma and crisp finish of Goryangju neatly round off the delicate umami of wonton soup.",
