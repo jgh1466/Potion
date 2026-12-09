@@ -245,7 +245,7 @@ function Index() {
     return (
       <section className="bg-intro flex min-h-screen flex-col items-center justify-center px-5 py-8 text-center">
         <div className="mb-3 text-[0.78rem] font-bold tracking-[0.14em] text-brand uppercase">
-          Gyeongju Brewery & Traditional Liquor Bar
+          GYEONGJU BREWERY & BAR
         </div>
         <h1 className="mb-4 font-serif text-[2.2rem] font-bold tracking-[0.06em]">POTION</h1>
         <p className="mb-8 max-w-[420px] text-[0.95rem] break-keep text-greeting">
