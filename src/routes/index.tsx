@@ -86,9 +86,9 @@ const SPECIALS = [
     abv: "ABV 22.5%",
     price: "10,000원",
     descKo:
-      "45도의 강한 타격감이 부드럽게 풀리면서, 마치 따뜻하고 진한 곡물 누룽지 차나 감칠맛 좋은 전통 차를 마시는 듯한 포근함을 줍니다.",
+      "22.5도의 강한 타격감이 부드럽게 풀리면서, 마치 따뜻하고 진한 곡물 누룽지 차나 감칠맛 좋은 전통 차를 마시는 듯한 포근함을 줍니다.",
     descEn:
-      "Softens a bold 45% spirit base into a comforting, warm cup reminiscent of rich roasted grain or traditional tea.",
+      "Softens a bold 22.5% spirit base into a comforting, warm cup reminiscent of rich roasted grain or traditional tea.",
     tagsKo: ["#누룽지", "#구수", "#감칠"],
     tagsEn: ["#ScorchedRice", "#Nutty", "#Umami"],
   },
@@ -397,7 +397,7 @@ function Index() {
                     <div>
                       <div className="text-[1.05rem] font-bold">{ko ? s.ko : s.en}</div>
                       <div className="mt-[3px] text-[0.8rem] text-muted-foreground">
-                        {s.abv} · {ko ? "1인당 1잔 한정 판매" : "Limited to 1 Glass per Person"}
+                        {s.abv}
                       </div>
                     </div>
                     <div className={priceClass}>{s.price}</div>
