@@ -10,8 +10,8 @@ describe("POTION makgeolli", () => {
     expect(drink).toMatchObject({ typeKo: "탁주", abv: "6%", makerKo: "포션" });
   });
 
-  it("costs 10,000 won per bottle", () => {
-    expect(drink?.bottle).toBe("10,000원");
+  it("costs 5,000 won per bottle", () => {
+    expect(drink?.bottle).toBe("5,000원");
   });
 
   it("has apple, yogurt and thick-texture characteristics", () => {

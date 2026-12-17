@@ -14,7 +14,28 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      drink_reviews: {
+        Row: {
+          content: string
+          created_at: string
+          drink_id: string
+          id: string
+        }
+        ComputedFields: never
+        Insert: {
+          content: string
+          created_at?: string
+          drink_id: string
+          id?: string
+        }
+        Update: {
+          content?: string
+          created_at?: string
+          drink_id?: string
+          id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never

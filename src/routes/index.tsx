@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
+import { DrinkReviews } from "@/components/drink-reviews";
 import { drinksData, foodsData, type Drink, type DrinkCategory } from "@/lib/menu-data";
 import { drinkImages } from "@/lib/drink-images";
 import { cn } from "@/lib/utils";
@@ -176,7 +177,7 @@ function DrinkCard({
           onClick={() => setOpen((v) => !v)}
           className="cursor-pointer rounded-lg border border-border bg-transparent px-[11px] py-[5px] text-[0.8rem] font-semibold hover:bg-secondary"
         >
-          {ko ? "상세설명 보기" : "Details"} {open ? "▴" : "▾"}
+          {ko ? "한 줄 평가" : "One-line Reviews"} {open ? "▴" : "▾"}
         </button>
         <button
           type="button"
@@ -191,14 +192,7 @@ function DrinkCard({
         </button>
       </div>
 
-      {open ? (
-        <div className="mt-3 rounded-lg bg-surface-note p-3 text-[0.84rem] text-body-text">
-          <div className="mb-1 text-[0.8rem] font-bold text-brand">
-            {ko ? "주류 & 양조장 노트" : "Liquor & Brewery Note"}
-          </div>
-          <p>{ko ? drink.detailKo : drink.detailEn}</p>
-        </div>
-      ) : null}
+      {open ? <DrinkReviews drinkId={drink.id} lang={lang} /> : null}
     </div>
   );
 }
