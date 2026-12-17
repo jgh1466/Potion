@@ -33,6 +33,23 @@ export type DrinkCategory = "takju" | "yakju" | "fruit" | "soju" | "spirits";
 export const drinksData: Record<DrinkCategory, Drink[]> = {
   takju: [
     {
+      id: "potion_makgeolli",
+      img: "",
+      ko: "포션 막걸리",
+      en: "POTION Makgeolli",
+      typeKo: "탁주",
+      typeEn: "Takju",
+      abv: "6%",
+      makerKo: "포션",
+      makerEn: "POTION",
+      bottle: "10,000원",
+      likes: 0,
+      tagsKo: ["#사과", "#요거트", "#꾸덕"],
+      tagsEn: ["#Apple", "#Yogurt", "#Thick"],
+      detailKo: "사과와 요거트의 풍미, 꾸덕한 질감이 특징인 포션의 탁주입니다.",
+      detailEn: "POTION takju with apple and yogurt notes and a thick texture.",
+    },
+    {
       id: "baekryeon",
       img: "백력미스티.PNG",
       ko: "백련미스티",
