@@ -14,4 +14,11 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it("opens the Sangsang Gomtang detail directly", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    expect(router.matchRoutes("/now/sangsang-gomtang").at(-1)?.routeId).toBe(
+      "/now/sangsang-gomtang",
+    );
+  });
 });

@@ -1,16 +1,21 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
 import { DrinkReviews } from "@/components/drink-reviews";
 import { drinksData, foodsData, type Drink, type DrinkCategory } from "@/lib/menu-data";
 import { drinkImages } from "@/lib/drink-images";
 import { cn } from "@/lib/utils";
+import partnerLogo from "@/assets/now/logo.jpg.asset.json";
 
 const TITLE = "POTION | 경주 전통주 바 & 양조장";
 const DESCRIPTION =
   "경주의 시간과 발효의 깊이를 한 잔에 담습니다. POTION의 음식, 전통주, 칵테일 메뉴판 (한국어 / English).";
 
 export const Route = createFileRoute("/")({
+  validateSearch: (search: Record<string, unknown>): { tab?: string; lang?: string } => ({
+    ...(search["tab"] === "now" ? { tab: "now" } : {}),
+    ...(search["lang"] === "en" ? { lang: "en" } : {}),
+  }),
   head: () => ({
     meta: [
       { title: TITLE },
@@ -33,7 +38,7 @@ const TABS: { id: TabId; ko: string; en: string }[] = [
   { id: "food", ko: "음식", en: "Food" },
   { id: "drinks", ko: "주류/음료", en: "Liquor & Bev" },
   { id: "story", ko: "스토리", en: "Story" },
-  { id: "event", ko: "이벤트", en: "Event" },
+  { id: "event", ko: "Now", en: "Now" },
   { id: "secret", ko: "비밀의 방", en: "Secret Room" },
 ];
 
@@ -198,9 +203,10 @@ function DrinkCard({
 }
 
 function Index() {
-  const [entered, setEntered] = useState(false);
-  const [lang, setLang] = useState<Lang>("ko");
-  const [tab, setTab] = useState<TabId>("food");
+  const search = Route.useSearch();
+  const [entered, setEntered] = useState(search.tab === "now");
+  const [lang, setLang] = useState<Lang>(search.lang === "en" ? "en" : "ko");
+  const [tab, setTab] = useState<TabId>(search.tab === "now" ? "event" : "food");
   const [likes, setLikes] = useState<Record<string, boolean>>({});
   const ko = lang === "ko";
 
@@ -434,13 +440,20 @@ function Index() {
         ) : null}
 
         {tab === "event" ? (
-          <div className="mb-4 rounded-[14px] border border-border bg-card px-5 py-[22px]">
-            <h2 className="mb-2.5 font-serif text-[1.15rem] font-bold">
-              {ko ? "공지사항 & 인스타그램 (@POTION_HAVEN)" : "Notices & Instagram (@POTION_HAVEN)"}
-            </h2>
-            <p className="text-[0.9rem] text-body-text">
-              {ko ? "준비중입니다." : "Coming soon."}
-            </p>
+          <div>
+            <SectionHeader>Now</SectionHeader>
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
+              <Link to="/now/sangsang-gomtang" search={lang === "en" ? { lang: "en" } : {}}
+                className="overflow-hidden rounded-xl border border-border bg-card transition-shadow hover:shadow-md focus-visible:outline-2 focus-visible:outline-ring"
+                aria-label={ko ? "상상곰탕 할인 자세히 보기" : "View Sangsang Gomtang discount"}>
+                <img src={partnerLogo.url} alt={ko ? "상상곰탕 로고" : "Sangsang Gomtang logo"}
+                  width={993} height={996} fetchPriority="high" className="aspect-square w-full object-contain" />
+                <div className="border-t border-border p-3 sm:p-4">
+                  <span className="inline-block rounded-full bg-brand-soft px-2.5 py-1 text-xs font-semibold text-brand">{ko ? "할인" : "Discount"}</span>
+                  <h3 className="mt-2 text-base font-bold">{ko ? "상상곰탕" : "Sangsang Gomtang"}</h3>
+                </div>
+              </Link>
+            </div>
           </div>
         ) : null}
 
