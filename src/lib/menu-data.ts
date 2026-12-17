@@ -323,7 +323,7 @@ export const foodsData: Food[] = [
     ko: "닭도리탕",
     en: "Spicy Chicken Stew",
     price: "13,000원",
-    comboKo: "한병 세트: 백련 미스티",
+    comboKo: "한 병 세트: 백련 미스티",
     comboEn: "Bottle Combo: Baekryeon Misty",
     comboPrice: "21,000원",
     descKo:
@@ -335,7 +335,7 @@ export const foodsData: Food[] = [
     ko: "버섯파스타",
     en: "Mushroom Pasta",
     price: "12,000원",
-    comboKo: "한병 세트: 한산소곡주",
+    comboKo: "한 병 세트: 한산소곡주",
     comboEn: "Bottle Combo: Hansan Sogokju",
     comboPrice: "27,000원",
     descKo:
@@ -347,7 +347,7 @@ export const foodsData: Food[] = [
     ko: "파전",
     en: "Green Onion Pancake",
     price: "7,000원",
-    comboKo: "한병 세트: 보리탁 막걸리",
+    comboKo: "한 병 세트: 보리탁 막걸리",
     comboEn: "Bottle Combo: Boritak Makgeolli",
     comboPrice: "12,000원",
     descKo:
@@ -370,7 +370,7 @@ export const foodsData: Food[] = [
     ko: "새우완탕면",
     en: "Shrimp Wonton Noodle Soup",
     price: "9,000원",
-    comboKo: "한병 세트: 서울고량주 레드",
+    comboKo: "한 병 세트: 서울고량주 레드",
     comboEn: "Bottle Combo: Seoul Goryangju Red",
     comboPrice: "28,000원",
     descKo: "완탕면의 담백한 감칠맛을 고량주의 화려한 향과 깔끔한 도수가 산뜻하게 정돈해 줍니다.",
@@ -381,7 +381,7 @@ export const foodsData: Food[] = [
     ko: "치즈 플레이트",
     en: "Cheese Plate",
     price: "10,000원",
-    comboKo: "한병 세트: 사이더",
+    comboKo: "한 병 세트: 사이더",
     comboEn: "Bottle Combo: Cider",
     comboPrice: "17,500원",
     descKo:
