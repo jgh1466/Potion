@@ -42,7 +42,7 @@ export const drinksData: Record<DrinkCategory, Drink[]> = {
       abv: "6%",
       makerKo: "포션",
       makerEn: "POTION",
-      bottle: "10,000원",
+      bottle: "5,000원",
       likes: 0,
       tagsKo: ["#사과", "#요거트", "#꾸덕"],
       tagsEn: ["#Apple", "#Yogurt", "#Thick"],
