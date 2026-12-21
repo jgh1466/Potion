@@ -30,16 +30,14 @@ export const Route = createFileRoute("/")({
 });
 
 type Lang = "ko" | "en";
-type TabId = "food" | "drinks" | "story" | "event" | "secret";
+type TabId = "food" | "drinks" | "event";
 
 const LIKES_KEY = "potion_liked_items";
 
 const TABS: { id: TabId; ko: string; en: string }[] = [
   { id: "food", ko: "음식", en: "Food" },
   { id: "drinks", ko: "주류/음료", en: "Liquor & Bev" },
-  { id: "story", ko: "스토리", en: "Story" },
   { id: "event", ko: "Now", en: "Now" },
-  { id: "secret", ko: "비밀의 방", en: "Secret Room" },
 ];
 
 const DRINK_SECTIONS: {
@@ -428,17 +426,6 @@ function Index() {
           </div>
         ) : null}
 
-        {tab === "story" ? (
-          <div className="mb-4 rounded-[14px] border border-border bg-card px-5 py-[22px]">
-            <h2 className="mb-2.5 font-serif text-[1.15rem] font-bold">
-              {ko ? "포션(POTION)이 전하고 싶은 이야기" : "The Story of POTION"}
-            </h2>
-            <p className="text-[0.9rem] text-body-text">
-              {ko ? "준비중입니다." : "Coming soon."}
-            </p>
-          </div>
-        ) : null}
-
         {tab === "event" ? (
           <div>
             <SectionHeader>Now</SectionHeader>
@@ -457,16 +444,6 @@ function Index() {
           </div>
         ) : null}
 
-        {tab === "secret" ? (
-          <div className="rounded-2xl bg-ink px-5 py-12 text-center text-ink-foreground">
-            <h3 className="mb-2.5 font-serif text-[1.3rem] font-bold tracking-[0.04em]">
-              {ko ? "🔒 비밀의 방" : "🔒 The Secret Room"}
-            </h3>
-            <p className="mx-auto max-w-[380px] text-[0.88rem] text-ink-muted">
-              {ko ? "준비중입니다." : "Coming soon."}
-            </p>
-          </div>
-        ) : null}
       </main>
     </div>
   );
