@@ -135,8 +135,8 @@ function DrinkCard({
 
   return (
     <div className={cardClass}>
-      <div className="flex items-start gap-3.5">
-        <div className="flex h-[92px] w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border bg-muted text-center text-[0.7rem] text-muted-foreground">
+      <div className="flex items-start gap-3.5 max-[359px]:gap-2">
+        <div className="flex h-[92px] w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border bg-muted text-center text-[0.7rem] text-muted-foreground max-[359px]:w-12">
           {drinkImages[drink.id] ? (
             <img
               src={drinkImages[drink.id]}
@@ -154,11 +154,6 @@ function DrinkCard({
           <div className="flex items-start justify-between gap-2">
             <div className="min-w-0">
               <div className="text-[1.05rem] font-bold">{ko ? drink.ko : drink.en}</div>
-              <div className="mt-[3px] text-[0.8rem] text-muted-foreground">
-                {ko
-                  ? `${drink.typeKo} · ${drink.abv} · ${drink.makerKo}`
-                  : `${drink.typeEn} · ${drink.abv} · ${drink.makerEn}`}
-              </div>
             </div>
             <div className={priceClass}>
               Bottle {drink.bottle}
@@ -168,6 +163,11 @@ function DrinkCard({
                 </span>
               ) : null}
             </div>
+          </div>
+          <div className="mt-[3px] text-[0.75rem] leading-snug tracking-tight text-muted-foreground sm:text-[0.8rem]">
+            {ko
+              ? `${drink.typeKo} · ${drink.abv} · ${drink.makerKo}`
+              : `${drink.typeEn} · ${drink.abv} · ${drink.makerEn}`}
           </div>
           <Tags tags={ko ? drink.tagsKo : drink.tagsEn} />
         </div>
