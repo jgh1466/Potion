@@ -51,7 +51,7 @@ function PartnerDetail() {
             <img src={beef.url} alt={ko ? "상상곰탕 육전" : "Beef pancakes"} width={1023} height={1280} loading="lazy" className="col-span-2 aspect-[4/3] w-full rounded-lg object-cover" />
           </div>
           <section className="px-4 pt-6" aria-label={ko ? "상상곰탕 메뉴" : "Sangsang Gomtang menu"}>
-            <h2 className="mb-3 font-serif text-lg font-bold">{ko ? "메뉴" : "Menu"}</h2>
+            <h2 className="mb-3 font-serif text-lg font-bold">{ko ? "\n" : "\n"}</h2>
             <img src={menu.url} alt={ko ? "상상곰탕 메뉴판: 맑은 한우곰탕 특 16,000원, 맑은 한우곰탕 12,000원, 한우 소고기 뭇국 12,000원, 미니 육전 15,000원, 육전 한판 28,000원, 음료 2,000원, 소주 4,000원, 맥주 5,000원, 공기밥 추가 1,000원" : "Menu: special beef soup ₩16,000; beef soup ₩12,000; beef radish soup ₩12,000; mini beef pancakes ₩15,000; beef pancake platter ₩28,000; soft drinks ₩2,000; soju ₩4,000; beer ₩5,000; extra rice ₩1,000"}
               width={904} height={1280} loading="lazy" className="h-auto w-full rounded-lg" />
           </section>
@@ -66,9 +66,9 @@ function PartnerDetail() {
               className="mt-2 inline-block text-sm font-semibold text-brand underline underline-offset-4">{ko ? "Google 지도에서 열기 ↗" : "Open in Google Maps ↗"}</a>
           </section>
           <section className="m-4 mt-1 rounded-xl border border-border bg-brand-soft p-5">
-            <h2 className="font-serif text-lg font-bold text-brand">{ko ? "암호를 말하면 2,000원 할인" : "Say the password for ₩2,000 off"}</h2>
+            <h2 className="font-serif text-lg font-bold text-brand">{ko ? "암호를 말하면 음료수 제공" : "암호를 말하면 음료수 제공"}</h2>
             <p className="mt-3 text-sm text-body-text">{ko ? "암호" : "Password"}</p>
-            <p className="mt-1 text-2xl font-bold text-brand" lang="ru">Спасибо.</p>
+            <p className="mt-1 text-2xl font-bold text-brand" lang="ru">천사</p>
             <p className="mt-3 text-sm text-body-text">{ko ? "암호는 주기적으로 수정됩니다." : "The password changes periodically."}</p>
           </section>
         </article>
