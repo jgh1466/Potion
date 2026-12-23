@@ -30,13 +30,14 @@ export const Route = createFileRoute("/")({
 });
 
 type Lang = "ko" | "en";
-type TabId = "food" | "drinks" | "event";
+type TabId = "food" | "drinks" | "story" | "event";
 
 const LIKES_KEY = "potion_liked_items";
 
 const TABS: { id: TabId; ko: string; en: string }[] = [
   { id: "food", ko: "음식", en: "Food" },
   { id: "drinks", ko: "주류/음료", en: "Liquor & Bev" },
+  { id: "story", ko: "스토리", en: "Story" },
   { id: "event", ko: "Now", en: "Now" },
 ];
 
@@ -424,6 +425,37 @@ function Index() {
               </div>
             </section>
           </div>
+        ) : null}
+
+        {tab === "story" ? (
+          <article aria-label="음식을 싸게 판매하는 이유">
+            <SectionHeader>{ko ? "스토리" : "Story"}</SectionHeader>
+            <div className="rounded-xl border border-border bg-card p-5 sm:p-7">
+              <h2 className="mb-7 font-serif text-xl font-bold text-brand">음식을 싸게 판매하는 이유</h2>
+              <div className="space-y-7 text-[0.95rem] leading-8 break-keep text-body-text">
+                <section>
+                  <h3 className="mb-2 font-bold text-foreground">1. 주․조연 구분</h3>
+                  <p>음식의 구성이나 재료를 주연, 조연, 엑스트라로 나누면 많은 사람들이 생각보다 조연, 엑스트라에는 관심이 없습니다. 버려지는 가니쉬, 밑반찬(조연, 엑스트라)의 비용을 아껴, 손님이 정말 원하시는 메인 재료의 양과 질을 높이는 데 집중하여 손님들에게 이득처럼 느끼도록 하고 싶어 이렇게 구분을 했습니다.</p>
+                </section>
+                <section>
+                  <h3 className="mb-2 font-bold text-foreground">2. 1인분</h3>
+                  <p>소위 혼술바라 불리는 곳은 온전히 혼자만의 시간을 즐기기 어렵거나 연령․인원 제한이 걸리는 경우가 많고, 일반 술집은 너무 소란스럽습니다. 그렇다고 식당에서 희석식 소주만 걸들이기엔 아쉬움이 남죠. 포션은 혼자나 2~3명 소수가 와서 부담 없이 술과 음식을 즐기며 쉬어갈 수 있도록, 처음부터 메뉴를 1인분 단위로 맞췄습니다. 그러다 보니 자연스럽게 가격 대도 낮아졌습니다.</p>
+                </section>
+                <section>
+                  <h3 className="mb-2 font-bold text-foreground">3. 식재료와 로스비용 관리</h3>
+                  <p>저는 단순히 음식을 팔지 않습니다. 술과 음식을 페어링하여 즐길 수 있는 테이스팅 체험을 제공하고 있습니다. 그러다 보니 다양한 술과 그에 맞는 식재료가 준비되는데, 한 메뉴를 위해 들여온 재료는 다른 메뉴에 함께 활용하기가 어렵고 재고 관리나 폐기 부담이 커집니다. 최고급 식재료로 요리를 하게 되면 가격이 높아지고 가게 출입을 힘들게 만드는 것 같아, 최대한 합리적인 식재료를 이용해서 요리를 하고 있습니다.</p>
+                </section>
+                <section>
+                  <h3 className="mb-2 font-bold text-foreground">4. 비주류 상권, 업종</h3>
+                  <p>지금 이 글을 보시는 사람들이 경주 사람인지 타지 여행객인지 모르겠지만 여기 상권은 황리단길에 밀려 젊은 사람은 없고 나이든 어르신과 외국인 노동자들이 많습니다. 경주 사람도 잘 안 오는 비주류 상권에 주류도 희석식 소주, 맥주, 와인, 위스키 등에 밀려 사람들이 선호하지 않는 주류, 전통주입니다. 비주류 상권에 비주류 업종. 제가 여기서 살아남으려면 비교적 저렴한 안주로 진입장벽을 낮춰 일단 들어오시게 하고, 그때 양조장에서 운영하는 술집이라는 전문성을 보이는 방법이라고 생각해서 안주를 저렴하게 판매하고 있습니다. 안주 가격이 가벼운 만큼, 평소 접하기 어렵던 전통주나 희귀한 술도 한 번쯤 부담 없이 도전해 보셨으면 하는 마음도 담았습니다.</p>
+                </section>
+                <section>
+                  <h3 className="mb-2 font-bold text-foreground">5. 경기의 악화</h3>
+                  <p>이건 말해 뭐하겠습니까? 뉴스만 봐도 많은 회사들이 적자를 보고 젊은 친구들마저 희망퇴직을 권유받으면 회사 사장이든 직원이든 각자의 자리에서 버티느라 지친 날, 적어도 한 끼만큼은 좋은 술과 음식 앞에서 긴장을 풀고 여유를 느끼며 기분이 조금이나마 풀리셨으면 좋겠다는 마음으로 가격을 낮췄습니다.</p>
+                </section>
+              </div>
+            </div>
+          </article>
         ) : null}
 
         {tab === "event" ? (
