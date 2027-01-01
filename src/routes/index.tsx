@@ -68,18 +68,6 @@ const DRINK_SECTIONS: {
 
 const SPECIALS = [
   {
-    ko: "허브 하이볼",
-    en: "Herb Highball",
-    abv: "ABV 7.5%",
-    price: "10,000원",
-    descKo:
-      "단맛은 덜어내고, 인삼주 특유의 쌉싸름함과 매장에서 직접 뽑아낸 허브의 아로마를 산뜻하게 채운 드라이 하이볼.",
-    descEn:
-      "A dry highball cutting back on sweetness, balancing ginseng bitterness with house-infused herbal aroma.",
-    tagsKo: ["#드라이", "#씁쓸함", "#허브", "#인삼"],
-    tagsEn: ["#Dry", "#Bitter", "#Herb", "#Ginseng"],
-  },
-  {
     ko: "오유와리 (삼해소주)",
     en: "Oyuwari (Samhae Soju)",
     abv: "ABV 22.5%",

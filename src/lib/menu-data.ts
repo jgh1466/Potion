@@ -327,18 +327,6 @@ export const foodsData: Food[] = [
       "The rich flavor of the pasta pairs beautifully with the deep, fermented aroma of Hansan Sogokju, while a subtle hint of spiciness provides a clean and crisp finish.",
   },
   {
-    ko: "파전",
-    en: "Green Onion Pancake",
-    price: "7,000원",
-    comboKo: "한 병 세트: 보리탁 막걸리",
-    comboEn: "Bottle Combo: Boritak Makgeolli",
-    comboPrice: "12,000원",
-    descKo:
-      "파전의 바삭하고 기름진 풍미를 막걸리의 산뜻한 탄산과 산미가 깔끔하게 잡아주는 조합입니다.",
-    descEn:
-      "The crispy, savory flavors of green onion pancake pair refreshingly with the crisp carbonation and acidity of makgeolli.",
-  },
-  {
     ko: "오뎅탕",
     en: "Fish Cake Soup",
     price: "10,000원",
@@ -359,17 +347,5 @@ export const foodsData: Food[] = [
     descKo: "완탕면의 담백한 감칠맛을 고량주의 화려한 향과 깔끔한 도수가 산뜻하게 정돈해 줍니다.",
     descEn:
       "The vibrant fruity aroma and crisp finish of Goryangju neatly round off the delicate umami of wonton soup.",
-  },
-  {
-    ko: "치즈 플레이트",
-    en: "Cheese Plate",
-    price: "10,000원",
-    comboKo: "한 병 세트: 사이더",
-    comboEn: "Bottle Combo: Cider",
-    comboPrice: "17,500원",
-    descKo:
-      "치즈의 감칠맛, 꿀의 달콤, 견과류의 고소함의 다양한 풍미가 사이더의 시원한 청량감이 입안을 정돈해 줍니다.",
-    descEn:
-      "A rich variety of flavors—savory cheese, sweet honey, and nutty nuts—is neatly refreshed by the cool, crisp effervescence of the cider.",
   },
 ];
